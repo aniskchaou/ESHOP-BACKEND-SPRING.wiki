@@ -1,4 +1,5 @@
 ## Introduction
+Shop Cart is an e-Commerce web application for an online digital goods store.
 
 ## Features
 Select products by category
